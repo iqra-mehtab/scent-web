@@ -1,0 +1,500 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+header{
+    display: flex;
+    justify-content: space-around;
+    background-color: white;
+    padding: 10px;
+    border: 1px solid #F5E6D0 ;
+}
+.logo{
+    color: black;
+}
+.nav{
+    display: flex;
+    gap: 30px;
+align-items: center;
+}
+.nav a{
+    text-decoration: none;
+    color:black;
+    }
+    a:hover{
+     color: #f1dbb9 ; 
+     transform: scale(1.05);
+     transition: 0.3s;
+}
+    .btn{
+        background:transparent;;
+        border: 1px solid black;  
+        color: black;
+        height: 30px;
+        width: 120px;
+        border-radius: 50px;
+        margin-top: 20px;
+      }
+      .btn:hover{
+         background-color:  #f1dbb9 ; 
+     transform: scale(1.05);
+     transition: 0.3s;
+      }
+    .hero{
+        background-image: url(https://t4.ftcdn.net/jpg/07/65/17/43/360_F_765174370_K4P10xXzsHerHNaVZxFeYcwOfAzbXI9x.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 80vh;
+        width: 84.2%;
+      }
+.hero{
+justify-content: space-around;
+padding: 100px;
+}
+.hero-text p{
+    color:  white;
+}
+.hero-text h1{
+    color:#F5E6D0;   
+}
+.btns{
+    display: flex;
+    gap: 15px;
+    padding: 0;
+    margin-top: 30px;
+}
+.shop:hover{
+     color:#F5E6D0 ; 
+     transform: scale(1.05);
+     transition: 0.3s;
+}
+.shop{
+   color:white ;
+   border:1px solid white;  
+   background-color:transparent; 
+    height: 40px;
+        width: 130px;
+        border-radius: 50px;
+}
+.explore{
+       color:white;   
+         border:1px solid white;  
+         background: transparent;
+        height: 40px;
+        width: 130px;
+        border-radius: 50px;
+}
+.explore:hover{
+   color: #F5E6D0; 
+   transform: scale(1.05);
+     transition: 0.3s;
+}
+.find{
+    padding: 30px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+  
+}
+.categories{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+.Men{
+background-image: url(https://emiratesoud.co.uk/cdn/shop/files/Lumiere-Garcon-100ml-EDP-FA-Paris-by-Fragrance-World-133025774.jpg?v=1718672227&width=1445);
+background-repeat: no-repeat;
+background-size: cover;
+    border: 1px solid black;
+    height: 200px;
+    width: 170px;
+}
+.Men p{
+    margin-top: 200px;
+    text-align: center;
+    font-size: 20px;
+}
+.Men:hover{
+    transform: scale(1.05);
+     transition: 0.5s;
+}
+.women{
+     border: 1px solid black;
+     height: 200px;
+    width: 170px;
+    background-image: url(https://image.made-in-china.com/2f0j00hwCioIGFLyfW/Wholesale-Mini-Perfumes-3-Piece-Perfume-Arabe-Original-Fragrance-20ml-Each-and-Small-Perfume-Bottle-for-Women-and-Men-Retail-Distribution.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.women p{
+     margin-top: 200px;
+    text-align: center;
+    font-size: 20px;
+}
+.women:hover{
+    transform: scale(1.05);
+     transition: 0.5s;
+}
+.Unisex{
+     border: 1px solid black;
+     height: 200px;
+    width: 170px;
+    background-image: url(https://beoneshopone.com/cdn/shop/files/LUMIERE-FLORALE.jpg?v=1784110994);
+     background-repeat: no-repeat;
+    background-size: cover;
+}
+.Unisex p{
+     margin-top: 200px;
+    text-align: center;
+    font-size: 20px;
+}
+.Unisex:hover{
+       transform: scale(1.05);
+     transition: 0.5s;
+}
+.Gift{
+     border: 1px solid black;
+     height: 200px;
+    width: 170px;
+    background-image: url(https://cdn.shopify.com/s/files/1/0628/7985/8897/files/linen_gift.png?v=1782851759);
+     background-repeat: no-repeat;
+    background-size: cover;
+}
+.Gift p{
+     margin-top: 200px;
+    text-align: center;
+    font-size: 20px;
+}
+.Gift:hover{
+       transform: scale(1.05);
+     transition: 0.5s;
+}
+.Mists{
+     border:1px solid black;
+     height: 200px;
+    width: 170px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIBWF3bOiNc9ORdn5GkpYx-fF7DgzrScX1JI_InJwrqw&s=10);
+     background-repeat: no-repeat;
+    background-size: cover;
+}
+.Mists p{
+     margin-top: 200px;
+    text-align: center;
+    font-size: 20px;
+}
+.Mists:hover{
+       transform: scale(1.05);
+     transition: 0.5s;
+}
+.Luxury{
+     border: 1px solid black;
+     height: 200px;
+    width: 170px;
+    background-image: url(https://m.media-amazon.com/images/I/61idiHSaTGL._AC_UF350,350_QL80_.jpg);
+     background-repeat: no-repeat;
+    background-size: cover;
+}
+.Luxury p{
+     margin-top: 200px;
+    text-align: center;
+    font-size: 20px;
+}
+.Luxury:hover{
+       transform: scale(1.05);
+     transition: 0.5s;
+}
+.product {
+    display: flex;
+    justify-content: space-around;
+}
+.noir{
+     background-image: url(https://www.frenchessence.com/cdn/shop/files/SQUARE-NOIR-6.jpg?v=1783768632);
+     background-repeat: no-repeat;
+    background-size: cover;
+    border: 1px solid black;
+      height: 200px;
+    width: 200px;
+}
+.noir:hover{
+     transform: scale(1.05);
+     transition: 0.5s;
+}
+.noir h3{
+ color: #F5E6D0;
+    margin-top: 200px;
+    text-align: center;
+     border:1px solid black;
+     background-color: #080808;
+}
+.noir p{
+     margin:0px;
+text-align: center;
+ border:1px solid black;
+  color:  #F5E6D0;
+  background-color: #080808;
+}
+.noir button{
+ text-align: center;
+ height: 30px;
+        width: 150px;
+        border-radius: 50px;
+        margin: 15px;
+           color:black ;
+        background-color: #F5E6D0;
+}
+.noir button:hover{
+    background-color: white;
+     transform: scale(1.05);
+     transition: 0.5s;
+}
+.bloom{
+    background-image: url(https://giftoo.com.pk/wp-content/uploads/2025/08/Giftoo-Pakistan-j.-Women-purfume-picture-3-scaled.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+     border: 1px solid black;
+       height: 200px;
+    width: 200px;
+}
+.bloom:hover{
+     transform: scale(1.05);
+     transition: 0.5s;
+}
+.bloom h3{
+    color:  #F5E6D0;
+    margin-top: 200px;
+    text-align: center;
+     border:1px solid black;
+     background-color: #080808;
+}
+.bloom p{
+    margin:0px;
+text-align: center;
+ border:1px solid black;
+ color:  #F5E6D0;
+ background-color: #080808;
+}
+.bloom button{
+    text-align: center;
+ height: 30px;
+        width: 150px;
+        border-radius: 50px;
+        margin: 15px;
+           color:black ;
+        background-color: #F5E6D0;
+}
+.bloom button:hover{
+     transform: scale(1.05);
+     transition: 0.5s;
+     background-color: white;
+}
+.elan{
+    background-image: url(https://www.cottonculture.co.in/cdn/shop/files/cotton-culture-elan-aromatic-spicy-eau-de-parfum-4.webp?v=1790226257&width=1500);
+    background-repeat: no-repeat;
+    background-size: cover;
+     border: 1px solid black;
+       height: 200px;
+    width: 200px;
+}
+.elan:hover{
+     transform: scale(1.05);
+     transition: 0.5s;
+}
+.elan h3{
+    color:  #F5E6D0;
+    margin-top: 200px;
+    text-align: center;
+    border:1px solid black; 
+    background-color: #080808;  
+}
+.elan p{
+margin:0px;
+text-align: center;
+border: 1px solid black;
+color:  #F5E6D0;
+background-color: #080808;
+}
+.elan button{
+align-items: center;
+ height: 30px;
+        width: 150px;
+        border-radius: 50px;
+        margin: 15px;
+        color:black ;
+        background-color: #F5E6D0;
+}
+.elan button:hover{
+     transform: scale(1.05);
+     transition: 0.5s;
+     background-color: white;
+}
+.speak{
+    color: white;
+    padding: 50px;
+    font-size: 20px;
+}
+.fresh{
+    color: black;
+    padding:30px ;
+}
+.presents{
+    background-image: url(https://img.magnific.com/free-photo/top-view-set-christmas-presents_23-2148317977.jpg?semt=ais_hybrid&w=740&q=80);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 300px;
+    width: 700px;
+    margin-top: 20px;
+}
+.ARRIVAL{
+    background-image: url(https://static.vecteezy.com/system/resources/thumbnails/071/440/331/small/perfume-bottle-silk-fabric-and-dried-flowers-photo.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 300px;
+    width: 700px;
+     margin-top: 20px;
+}
+.ARRIVAL h2{
+    margin: 0px;
+}
+.sets{
+     background-color:white;
+        border: none;  
+        color: black;
+        height: 30px;
+        width: 120px;
+        border-radius: 50px;
+        margin: 20px;
+}
+.sets:hover{
+    background-color: #F5E6D0;
+       transform: scale(1.05);
+     transition: 0.5s;
+}
+.now{
+     background:transparent;
+        border: 1px solid black;  
+        color: black;
+        height: 30px;
+        width: 120px;
+        border-radius: 50px;
+        margin: 20px;
+}
+.now:hover{
+    background-color:white  ;
+       transform: scale(1.05);
+     transition: 0.5s;
+}
+.card{
+    background-color: white;
+}
+.paragraphs{
+    display: flex;
+    margin-top: 150px;
+}
+.story{
+    margin: 30px;
+    background-color: #eeeae3;
+    padding: 40px;
+}
+.story:hover{
+    transform: scale(1.05);
+     transition: 0.5s;
+}
+.ourstory{
+     background:transparent;;
+        border: 1px solid black;  
+        color: black;
+        height: 30px;
+        width: 120px;
+        border-radius: 50px;
+        margin: 20px;
+}
+.ourstory:hover{
+     transform: scale(1.05);
+     transition: 0.5s;
+}
+.detail{
+    display: flex;
+    justify-content: space-around;
+    border: 1px solid white;
+    margin: 30px;
+}
+.discription{
+      margin: 20px;
+     background-color: #eeeae3;
+     padding: 40px;
+}
+.discription:hover{
+transform: scale(1.05);
+     transition: 0.5s;
+}
+.newsletter {
+    background-color: #171513;
+    color:  #F5E6D0;
+    padding: 35px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+input {
+    padding: 13px;
+    width: 200px;
+    border-radius: 25px;
+    border: none;
+}
+.sub{
+    background:transparent;
+        border: 1px solid  #F5E6D0;  
+        color: #F5E6D0 ;
+        height: 30px;
+        width: 150px;
+        border-radius: 50px;
+        margin: 20px;
+}
+.sub:hover{
+  color: white;
+  transform: scale(1.05);
+     transition: 0.5s;
+}
+.reviews {
+    padding: 40px 5%;
+}
+.reviews h4{
+     margin: 20px;
+     font: bold;
+     font-size: 20px;
+    }
+.reviews h2{
+    margin: 20px;
+}
+.review-box {
+    display: flex;
+    gap: 20px;
+}
+.review-box div {
+    background-color:#eeeae3;
+    padding: 25px;
+    width: 33%;
+}
+.review-box div:hover{
+       transform: scale(1.05);
+     transition: 0.5s;
+}
+.icon{
+    color: goldenrod;
+    margin: 10px;
+}
+footer {
+    background-color: black;
+    padding: 45px 5%;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    color:  #F5E6D0;
+}
+.footer-icon{
+    margin-top: 12px;
+}
+footer p {
+    margin-top: 14px;
+    font-size: 15px;
+}
+
