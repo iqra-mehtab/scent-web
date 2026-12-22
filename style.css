@@ -12,6 +12,7 @@ header{
 }
 .logo{
     color: black;
+    margin:0px;
 }
 .nav{
     display: flex;
